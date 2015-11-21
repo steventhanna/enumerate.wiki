@@ -50,3 +50,12 @@ console.log("There was an error creating the enumerate.");
 console.log("Error = " + err);
 console.log("Error Code: 00005");
 ```
+
+## Story Controller
+`00006`: Error finding the user on the database
+```js
+console.log("There was an error finding the user.");
+console.log("Error = " + err);
+console.log("Error Code: 00006");
+res.serverError();
+```
